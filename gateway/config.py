@@ -364,7 +364,7 @@ class StreamingConfig:
     #   "edit"  — progressive editMessageText only (legacy/default
     #             behaviour).
     #   "off"   — disable streaming entirely.
-    transport: str = "edit"
+    transport: str = "off"  # burda-fork v0.14.0-burda.1: safer default — sendMessageDraft (Bot API 9.5) truncates first ~24 chars of first message
     edit_interval: float = DEFAULT_STREAMING_EDIT_INTERVAL
     buffer_threshold: int = DEFAULT_STREAMING_BUFFER_THRESHOLD
     cursor: str = DEFAULT_STREAMING_CURSOR
